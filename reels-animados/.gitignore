@@ -1,0 +1,4 @@
+.hyperframes/
+projetos/*/video.mp4
+projetos/*/renders/
+!projetos/*/compositions/

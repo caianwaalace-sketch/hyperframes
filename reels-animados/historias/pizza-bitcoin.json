@@ -1,0 +1,156 @@
+{
+  "titulo": "As pizzas de 1 bilhão de dólares",
+  "slug": "pizza-bitcoin",
+  "voz": { "id": "7lu3ze7orhWaNeSPowWx", "velocidade": 1.08 },
+  "musica": "upbeat playful cartoon background music, light pizzicato and ukulele, bouncy, no vocals, curious storytelling vibe",
+  "cenas": [
+    {
+      "texto": "Esse cara pagou mais de um bilhão de dólares... em duas pizzas.",
+      "destaques": { "bilhão": "amarelo", "dólares": "amarelo", "pizzas": "vermelho" },
+      "fundo": "#FFD23F",
+      "padrao": "raios",
+      "personagem": { "x": 540, "expressao": "malandro", "pose": "segurar" },
+      "expressoes": [{ "em": "bilhão", "e": "chocado" }, { "em": "pizzas", "e": "feliz" }],
+      "acoes": [{ "em": "bilhão", "tipo": "tremer" }, { "em": "pizzas", "tipo": "pulo" }],
+      "elementos": [
+        { "tipo": "numero", "em": "Esse", "duracao": 2.2, "de": 0, "ate": 1000000000, "prefixo": "US$ ", "x": 540, "y": 440, "tamanho": 96, "cor": "#1B9E3E" },
+        { "tipo": "prop", "svg": "caixaPizza", "em": "pizzas", "naMao": true, "tamanho": 230, "anim": "pop" },
+        { "tipo": "prop", "svg": "pizza", "em": "duas", "x": 210, "y": 640, "tamanho": 150, "anim": "spin", "idle": "flutuar" }
+      ],
+      "camera": "punch"
+    },
+    {
+      "texto": "Em 2010, um programador chamado Laszlo estava com fome.",
+      "destaques": { "2010": "azul", "Laszlo": "amarelo", "fome": "vermelho" },
+      "fundo": "#7FD1FF",
+      "padrao": "bolinhas",
+      "personagem": { "x": 600, "expressao": "neutro", "pose": "idle" },
+      "expressoes": [{ "em": "fome", "e": "triste" }],
+      "poses": [{ "em": "fome", "p": "barriga" }],
+      "acoes": [{ "em": "fome", "tipo": "agachar" }],
+      "elementos": [
+        { "tipo": "prop", "svg": "calendario", "texto": "2010", "em": "2010", "x": 230, "y": 470, "tamanho": 240, "anim": "drop", "rot": -8 },
+        { "tipo": "prop", "svg": "laptop", "em": "programador", "x": 830, "y": 470, "tamanho": 200, "anim": "slideR" },
+        { "tipo": "balao", "estilo": "pensamento", "em": "fome", "x": 330, "y": 520, "svg": "pizza", "tamanho": 220 }
+      ],
+      "camera": "push"
+    },
+    {
+      "texto": "Então ele entrou num fórum da internet e fez uma proposta estranha:",
+      "destaques": { "fórum": "azul", "estranha": "amarelo" },
+      "fundo": "#C8B6FF",
+      "padrao": "grade",
+      "personagem": { "x": 760, "expressao": "pensativo", "pose": "pensar", "escala": 0.9 },
+      "expressoes": [{ "em": "proposta", "e": "malandro" }],
+      "poses": [{ "em": "proposta", "p": "apontar_esq" }],
+      "elementos": [
+        { "tipo": "janela", "em": "fórum", "x": 380, "y": 620, "largura": 500, "titulo": "bitcointalk.org", "linhas": ["Pizza for bitcoins?", "Pago 10.000 BTC", "por 2 pizzas grandes"] },
+        { "tipo": "prop", "svg": "interrogacao", "em": "estranha", "x": 860, "y": 380, "tamanho": 150, "anim": "pop", "idle": "balancar" }
+      ],
+      "camera": "pan"
+    },
+    {
+      "texto": "quem me trouxer duas pizzas ganha dez mil bitcoins.",
+      "destaques": { "duas": "vermelho", "pizzas": "vermelho", "dez": "amarelo", "mil": "amarelo", "bitcoins": "amarelo" },
+      "fundo": "#FF9F1C",
+      "padrao": "raios",
+      "personagem": { "x": 540, "expressao": "feliz", "pose": "maosParaCima" },
+      "acoes": [{ "em": "bitcoins", "tipo": "pulo" }],
+      "elementos": [
+        { "tipo": "texto", "texto": "2 PIZZAS = 10.000 BTC", "em": "duas", "x": 540, "y": 330, "tamanho": 76, "estilo": "etiqueta", "largura": 900, "cor": "#FFFFFF", "fundoTexto": "#1A1A1A" },
+        { "tipo": "chuva", "svg": "bitcoin", "em": "bitcoins", "quantidade": 9, "tamanho": 110 }
+      ],
+      "camera": "punch"
+    },
+    {
+      "texto": "Na época, isso valia uns quarenta e um dólares.",
+      "destaques": { "quarenta": "verde", "um": "verde", "dólares": "verde" },
+      "fundo": "#B8F2C9",
+      "padrao": "bolinhas",
+      "personagem": { "x": 540, "expressao": "neutro", "pose": "ombros" },
+      "expressoes": [{ "em": "quarenta", "e": "malandro" }],
+      "elementos": [
+        { "tipo": "texto", "texto": "US$ 41", "em": "quarenta", "x": 540, "y": 420, "tamanho": 190, "estilo": "carimbo", "cor": "#1B9E3E", "rot": -7 },
+        { "tipo": "prop", "svg": "dinheiro", "em": "valia", "x": 210, "y": 700, "tamanho": 170, "anim": "slideL", "rot": -12 }
+      ],
+      "camera": "push"
+    },
+    {
+      "texto": "Quatro dias depois, alguém aceitou. E ele comeu as pizzas mais caras da história.",
+      "destaques": { "Quatro": "azul", "aceitou": "verde", "caras": "amarelo", "história": "amarelo" },
+      "fundo": "#FFB5C2",
+      "padrao": "grade",
+      "personagem": { "x": 540, "expressao": "neutro", "pose": "idle" },
+      "expressoes": [{ "em": "aceitou", "e": "chocado" }, { "em": "comeu", "e": "feliz" }],
+      "poses": [{ "em": "aceitou", "p": "maosParaCima" }, { "em": "comeu", "p": "segurar" }],
+      "acoes": [{ "em": "aceitou", "tipo": "pulo" }, { "em": "caras", "tipo": "pulo" }],
+      "elementos": [
+        { "tipo": "prop", "svg": "relogio", "em": "Quatro", "sai": "aceitou", "x": 540, "y": 420, "tamanho": 220, "anim": "pop", "idle": "girarPonteiro" },
+        { "tipo": "prop", "svg": "pizza", "em": "comeu", "naMao": true, "tamanho": 200, "anim": "pop" },
+        { "tipo": "texto", "texto": "A PIZZA MAIS CARA DA HISTÓRIA", "em": "caras", "x": 540, "y": 380, "tamanho": 74, "estilo": "etiqueta", "cor": "#1A1A1A", "fundoTexto": "#FFE600", "largura": 820 }
+      ],
+      "camera": "punch"
+    },
+    {
+      "texto": "Só que, anos depois, o bitcoin explodiu...",
+      "destaques": { "bitcoin": "amarelo", "explodiu": "vermelho" },
+      "fundo": "#1E2A4A",
+      "padrao": "raios",
+      "personagem": { "x": 540, "expressao": "neutro", "pose": "idle", "escala": 0.9 },
+      "expressoes": [{ "em": "explodiu", "e": "chocado" }],
+      "poses": [{ "em": "explodiu", "p": "maosNoRosto" }],
+      "acoes": [{ "em": "explodiu", "tipo": "tremer" }],
+      "elementos": [
+        { "tipo": "grafico", "em": "anos", "x": 540, "y": 470, "largura": 760, "altura": 420, "cor": "#3CFF6E" },
+        { "tipo": "prop", "svg": "foguete", "em": "explodiu", "x": 860, "y": 300, "tamanho": 170, "anim": "voo" }
+      ],
+      "camera": "push"
+    },
+    {
+      "texto": "e aquelas pizzas passaram a valer mais de um bilhão de dólares.",
+      "destaques": { "pizzas": "vermelho", "bilhão": "amarelo", "dólares": "amarelo" },
+      "fundo": "#FFD23F",
+      "padrao": "raios",
+      "personagem": { "x": 540, "expressao": "chocado", "pose": "maosNoRosto" },
+      "expressoes": [{ "em": "bilhão", "e": "triste" }],
+      "acoes": [{ "em": "bilhão", "tipo": "desmaiar" }],
+      "elementos": [
+        { "tipo": "prop", "svg": "pizza", "em": "pizzas", "x": 220, "y": 620, "tamanho": 150, "anim": "pop", "idle": "flutuar" },
+        { "tipo": "numero", "em": "valer", "de": 41, "ate": 1000000000, "prefixo": "US$ ", "x": 540, "y": 440, "tamanho": 100, "cor": "#1B9E3E" },
+        { "tipo": "chuva", "svg": "dinheiro", "em": "bilhão", "quantidade": 8, "tamanho": 120 }
+      ],
+      "camera": "punch"
+    },
+    {
+      "texto": "Hoje, todo vinte e dois de maio é o Bitcoin Pizza Day. E ele diz que não se arrepende.",
+      "destaques": { "vinte": "azul", "dois": "azul", "maio": "azul", "Pizza": "vermelho", "Day": "vermelho", "não": "verde", "arrepende": "verde" },
+      "fundo": "#7FD1FF",
+      "padrao": "bolinhas",
+      "personagem": { "x": 540, "expressao": "feliz", "pose": "comemorar" },
+      "expressoes": [{ "em": "diz", "e": "malandro" }],
+      "poses": [{ "em": "diz", "p": "joinha" }],
+      "acoes": [{ "em": "Pizza", "tipo": "pulo" }],
+      "elementos": [
+        { "tipo": "prop", "svg": "calendario", "texto": "22/05", "em": "vinte", "x": 250, "y": 430, "tamanho": 230, "anim": "drop", "rot": 6 },
+        { "tipo": "confete", "em": "Pizza", "quantidade": 26 },
+        { "tipo": "texto", "texto": "BITCOIN PIZZA DAY", "em": "Bitcoin", "x": 690, "y": 330, "tamanho": 78, "estilo": "etiqueta", "cor": "#FFFFFF", "fundoTexto": "#E63946", "rot": 4, "largura": 560 }
+      ],
+      "camera": "pan"
+    },
+    {
+      "texto": "E você? Teria comido a pizza? Comenta aí!",
+      "destaques": { "você": "amarelo", "pizza": "vermelho", "Comenta": "verde" },
+      "fundo": "#FF6B6B",
+      "padrao": "raios",
+      "personagem": { "x": 540, "expressao": "pensativo", "pose": "apontar_frente" },
+      "expressoes": [{ "em": "Comenta", "e": "feliz" }],
+      "acoes": [{ "em": "você", "tipo": "zoomRosto" }],
+      "elementos": [
+        { "tipo": "prop", "svg": "interrogacao", "em": "Teria", "x": 220, "y": 430, "tamanho": 170, "anim": "pop", "idle": "balancar" },
+        { "tipo": "prop", "svg": "pizza", "em": "pizza", "x": 860, "y": 430, "tamanho": 170, "anim": "spin", "idle": "flutuar" },
+        { "tipo": "prop", "svg": "comentario", "em": "Comenta", "x": 540, "y": 330, "tamanho": 200, "anim": "pop" }
+      ],
+      "camera": "punch"
+    }
+  ]
+}

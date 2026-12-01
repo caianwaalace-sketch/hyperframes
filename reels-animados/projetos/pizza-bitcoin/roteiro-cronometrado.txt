@@ -1,0 +1,10 @@
+01  0.00s → 3.04s  Esse cara pagou mais de um bilhão de dólares... em duas pizzas.
+02  3.04s → 6.06s  Em 2010, um programador chamado Laszlo estava com fome.
+03  6.07s → 8.91s  Então ele entrou num fórum da internet e fez uma proposta estranha:
+04  8.91s → 11.57s  quem me trouxer duas pizzas ganha dez mil bitcoins.
+05  11.57s → 13.60s  Na época, isso valia uns quarenta e um dólares.
+06  13.60s → 17.31s  Quatro dias depois, alguém aceitou. E ele comeu as pizzas mais caras da história.
+07  17.32s → 19.57s  Só que, anos depois, o bitcoin explodiu...
+08  19.57s → 22.40s  e aquelas pizzas passaram a valer mais de um bilhão de dólares.
+09  22.40s → 26.45s  Hoje, todo vinte e dois de maio é o Bitcoin Pizza Day. E ele diz que não se arrepende.
+10  26.45s → 30.64s  E você? Teria comido a pizza? Comenta aí!
